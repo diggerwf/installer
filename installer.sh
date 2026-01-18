@@ -2,7 +2,7 @@
 
 # --- KONFIGURATION ---
 REPO_URL="https://github.com/diggerwf/installer.git"
-BRANCH="beta-1"
+BRANCH="Beta-1"
 START_FILE="start.sh"
 # ---------------------
 
